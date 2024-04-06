@@ -1,1 +1,1 @@
-Welcome to the XES wiki!
+[接口设计](https://github.com/haveTryTwo/XES/wiki/%E6%8E%A5%E5%8F%A3%E7%9A%84%E8%AE%BE%E8%AE%A1)
